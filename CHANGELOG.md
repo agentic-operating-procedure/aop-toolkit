@@ -4,6 +4,10 @@ All notable changes to this repository are documented here. Format follows [Keep
 
 ## [Unreleased]
 
+### Changed
+
+- Licence switched from MIT to Apache-2.0 (CR-046).
+
 ### Fixed
 - CR-041: Add a diagnostic cycle-time validator and regression tests; preserve source fixture pending boundary adjudication.
 
